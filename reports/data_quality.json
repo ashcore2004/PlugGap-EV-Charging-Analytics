@@ -1,0 +1,19 @@
+{
+  "source_records": 148136,
+  "source_fields": 17,
+  "distinct_original_objectid": 77942,
+  "exact_attribute_repeat": 56046,
+  "invalid_core_field": 8,
+  "over_48h_operational_scope": 651,
+  "included_records": 91431,
+  "station_labels": 53,
+  "included_timestamp_review": 231,
+  "nonpositive_charge_sessions": 16052,
+  "first_session": "2018-01-01 17:49:00",
+  "last_session": "2023-11-30 23:27:00",
+  "raw_with_repeats_scope_records": 147041,
+  "raw_with_repeats_scope_noncharging_hours": 96177.21,
+  "raw_with_repeats_scenario_hours": 18274.772638888888,
+  "deduplicated_noncharging_hours": 58754.21555555556,
+  "deduplicated_scenario_hours": 10828.007916666667
+}

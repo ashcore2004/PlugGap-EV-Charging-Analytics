@@ -1,0 +1,54 @@
+station_id,station_name,address,city,port_type
+1,BOULDER / AIRPORT ST1,3335 Airport Rd,Boulder,Level 2
+2,BOULDER / ALPINE ST1,1275 Alpine Ave,Boulder,Level 2
+3,BOULDER / ALPINE ST1,2667 Broadway,Boulder,Level 2
+4,BOULDER / ANNEX ST1,7315 Red Deer Dr,Boulder,Level 2
+5,BOULDER / ATRIUM ST1,1770 13th St,Boulder,Level 2
+6,BOULDER / BASELINE ST1,600 Baseline Rd,Boulder,Level 2
+7,BOULDER / BASELINE ST1,900 Baseline Rd,Boulder,Level 2
+8,BOULDER / BOULDER PARK S1,1739 Broadway,Boulder,Level 2
+9,BOULDER / BOULDER PARK S2,1739 Broadway,Boulder,Level 2
+10,BOULDER / CARPENTER PARK1,1505 30th St,Boulder,Level 2
+11,BOULDER / CARPENTER PARK2,1505 30th St,Boulder,Level 2
+12,BOULDER / EAST REC,5660 Sioux Dr,Boulder,Level 2
+13,BOULDER / FACILITIES ST1,1745 14th street,Boulder,Level 2
+14,BOULDER / FLT MNT E1,5064 Pearl St,Boulder,Level 2
+15,BOULDER / FLT MNT E2,5064 Pearl St,Boulder,Level 2
+16,BOULDER / FLT MNT E3,5064 Pearl St,Boulder,Level 2
+17,BOULDER / FLT MNT E4,5064 Pearl St,Boulder,Level 2
+18,BOULDER / FLT MNT E5,5064 Pearl St,Boulder,Level 2
+19,BOULDER / FLT MNT E6,5064 Pearl St,Boulder,Level 2
+20,BOULDER / FLT MNT E7,5064 Pearl St,Boulder,Level 2
+21,BOULDER / FLT MNT E8,5064 Pearl St,Boulder,Level 2
+22,BOULDER / JUNCTION ST1,2280 Junction Pl,Boulder,Level 2
+23,BOULDER / MSC E1,5050 Pearl St,Boulder,Level 2
+24,BOULDER / MSC E2,5050 Pearl St,Boulder,Level 2
+25,BOULDER / N BOULDER REC 1,3172 Broadway,Boulder,Level 2
+26,BOULDER / OSMP FLEET 1,2520 55th St,Boulder,Level 2
+27,BOULDER / OSMP FLEET 2,2520 55th St,Boulder,Level 2
+28,BOULDER / REC CENTER ST1,1360 Gillaspie Dr,Boulder,Level 2
+29,BOULDER / REC CENTER ST2,1360 Gillaspie Dr,Boulder,Level 2
+30,BOULDER / RESERVOIR ST1,5565 51st St,Boulder,Level 2
+31,BOULDER / RESERVOIR ST2,5565 51st St,Boulder,Level 2
+32,BOULDER / VALMONT ST1,5333 Valmont Rd,Boulder,Level 2
+33,BOULDER / VALMONT ST2,5333 Valmont Rd,Boulder,Level 2
+34,BOULDERJUNCTION / JUNCTION ST1,2280 Junction Pl,Boulder,Level 2
+35,COMM VITALITY / 1000WALNUT1,900 Walnut St,Boulder,Level 2
+36,COMM VITALITY / 1000WALNUT2,900 Walnut St,Boulder,Level 2
+37,COMM VITALITY / 1100WALNUT1,1100 Walnut,Boulder,Level 2
+38,COMM VITALITY / 1104 SPRUCE1,1100 Spruce St,Boulder,Level 2
+39,COMM VITALITY / 1400 WALNUT1,1400 Walnut St,Boulder,Level 2
+40,COMM VITALITY / 1500PEARL1,1500 Pearl St,Boulder,Level 2
+41,COMM VITALITY / 1500PEARL2,1500 Pearl St,Boulder,Level 2
+42,COMM VITALITY / 2200 BROADWAY1,2150 13th St,Boulder,Level 2
+43,COMM VITALITY / 2200 BROADWAY1,2240 Broadway,Boulder,Level 2
+44,COMM VITALITY / 5050 PEARL 1,5050 Pearl St,Boulder,Level 2
+45,COMM VITALITY / BOULDER JCTN,2052 Junction Pl,Boulder,Level 2
+46,MUNICIPAL SC / 1000WALNUT1,900 Walnut St,Boulder,Level 2
+47,MUNICIPAL SC / 1000WALNUT2,900 Walnut St,Boulder,Level 2
+48,MUNICIPAL SC / 1100WALNUT1,1100 Walnut,Boulder,Level 2
+49,MUNICIPAL SC / 1104 SPRUCE1,1100 Spruce St,Boulder,Level 2
+50,MUNICIPAL SC / 1400 WALNUT1,1400 Walnut St,Boulder,Level 2
+51,MUNICIPAL SC / 1500PEARL1,1500 Pearl St,Boulder,Level 2
+52,MUNICIPAL SC / 1500PEARL2,1500 Pearl St,Boulder,Level 2
+53,MUNICIPAL SC / 2200 BROADWAY1,2240 Broadway,Boulder,Level 2

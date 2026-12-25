@@ -1,0 +1,11 @@
+{
+  "sessions": 91431,
+  "station_labels": 53,
+  "connected_hours": 204805.45916666667,
+  "charging_hours": 146051.2436111111,
+  "noncharging_hours": 58754.21555555556,
+  "noncharging_pct": 28.687817109280534,
+  "energy_kwh": 718811.281,
+  "scenario_hours": 10828.007916666667,
+  "zero_charge_records": 16052
+}

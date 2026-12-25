@@ -1,0 +1,10 @@
+{
+  "source": "City of Boulder Open Data",
+  "source_url": "https://open-data.bouldercolorado.gov/datasets/95992b3938be4622b07f0b05eba95d4c_0",
+  "api": "https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Electric_Vehicle_Charging_Station_Data/FeatureServer/0/query",
+  "rows": 148136,
+  "fields": 17,
+  "sha256": "38c665f89fcecea67a88d27a98241a892098ba493dcb7d6e45eb9d451b12d36b",
+  "license": "CC0 (official ArcGIS metadata)",
+  "note": "Original API attributes; no geometry or transformations."
+}
